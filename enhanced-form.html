@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enhanced HTML5 Page with Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6 margin 20px;
+        padding: 20px;
+        background-color: #f4f4f4;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-bottom: 20px;
+      }
+      table,
+      th,
+      td {
+        border: 1px solid #333;
+      }
+      th,
+      td {
+        padding: 8px;
+        text-align: left;
+      }
+      fieldset {
+        border: 2px solid #333;
+        margin-bottom: 15px;
+        padding: 10px;
+      }
+      legend {
+        font-weight: bold;
+      }
+      label {
+        display: block;
+        margin-top: 8px;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 6px;
+        margin-top: 4px;
+      }
+      input[type='submit'] {
+        width: auto;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>HTML5 Advanced Content & Form</h1>
+      <p>
+        This page demonstrates the use of lists, tables, media, and HTML5 forms
+        with built-in validation.
+      </p>
+    </header>
+
+    <!-- LISTS -->
+    <section>
+      <h2>Popular Programming Languages</h2>
+      <ul>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>C++</li>
+      </ul>
+
+      <h3>Steps to Create a Web Page</h3>
+      <ol>
+        <li>Write HTML structure</li>
+        <li>Add CSS styling</li>
+        <li>Enhance with JavaScript (optional)</li>
+      </ol>
+    </section>
+
+    <!-- TABLE -->
+    <section>
+      <h2>Student Scores</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Anna</td>
+            <td>Math</td>
+            <td>88</td>
+          </tr>
+          <tr>
+            <td>James</td>
+            <td>Science</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Maria</td>
+            <td>History</td>
+            <td>85</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- MEDIA -->
+    <section>
+      <h2>HTML5 Media</h2>
+      <img src="myphoto.jpg.jpg" alt="Mr.Hygue" width="300" />
+
+      <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <!-- FORM -->
+    <section>
+      <h2>Registration Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your name"
+            required
+            minlength="3"
+          />
+
+          <label for="email">Email Address:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          />
+
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" min="18" max="99" required />
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Details</legend>
+          <label for="username">Username:</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            required
+            pattern="[A-Za-z0-9]{5,}"
+          />
+
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            minlength="6"
+          />
+
+          <label for="confirm">Confirm Password:</label>
+          <input
+            type="password"
+            id="confirm"
+            name="confirm"
+            required
+            minlength="6"
+          />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <label for="course">Select a Course:</label>
+          <select id="course" name="course" required>
+            <option value="">--Please choose--</option>
+            <option value="webdev">Web Development</option>
+            <option value="datasci">Data Science</option>
+            <option value="cybersec">Cybersecurity</option>
+          </select>
+
+          <label>
+            <input type="checkbox" name="newsletter" value="yes" /> Subscribe to
+            newsletter
+          </label>
+        </fieldset>
+
+        <input type="submit" value="Register" />
+      </form>
+    </section>
+  </body>
+</html>
